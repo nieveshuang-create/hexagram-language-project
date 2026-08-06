@@ -1,2 +1,2 @@
-# hexagram-language-project
-The Hexagram Language Project (HLP): a writing-first constructed language inspired by the symbolic structure of the I Ching
+# Hexagram-Language-Project (HLP)
+A writing-first constructed language inspired by the symbolic structure of the _I Ching_.
